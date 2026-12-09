@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8dce7">
+<title>For Anyem, With Love ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#d88da8;--deep:#985d75;--ink:#674b58;--paper:#fffafc;--pink:#f7e4eb;--line:#efd5df;--muted:#967b87}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 10%,#fff 0,transparent 32%),radial-gradient(ellipse at 90% 30%,#f4dce6 0,transparent 35%),linear-gradient(135deg,#f9eaf0,#f7dfe8 55%,#fdf4f7);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background-image:radial-gradient(#bd8198 .7px,transparent .7px);background-size:18px 18px;z-index:-1}
+button,a{font:inherit}button{cursor:pointer}
+.wrap{width:min(100% - 34px,900px);margin:auto}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:75px 0 55px;position:relative}
+.hero-inner{max-width:700px;position:relative}
+.eyebrow,.kicker{letter-spacing:.25em;text-transform:uppercase;font-size:.68rem;color:#a8798c}
+h1,h2,h3,.serif{font-family:'Playfair Display',serif;font-weight:500}
+h1{font-size:clamp(3.3rem,10vw,6.8rem);line-height:1.02;margin:20px 0;color:#9d627b}
+h1 em{font-weight:500;color:#c7839e}
+.lead{font-size:1rem;line-height:1.95;max-width:560px;margin:0 auto;color:#806473}
+.flower{font-size:2rem;color:#d49ab0;display:block;margin:22px}
+.primary{border:0;border-radius:999px;padding:14px 25px;background:#a86d85;color:white;box-shadow:0 10px 25px #b47b9140;transition:.25s;margin-top:27px}
+.primary:hover{transform:translateY(-3px);background:#925a72}
+.small-note{font-size:.75rem;color:#a27c8b;margin-top:14px}
+.corner{position:absolute;color:#d49ab0;opacity:.65;font-size:2rem;animation:float 5s ease-in-out infinite}
+.c1{top:16%;left:8%}.c2{top:24%;right:8%;animation-delay:1s}.c3{bottom:16%;left:15%;animation-delay:2s}.c4{bottom:20%;right:13%;animation-delay:1.5s}
+@keyframes float{50%{transform:translateY(-13px) rotate(8deg)}}
+nav{position:sticky;top:0;z-index:8;background:#fffaf2c9;backdrop-filter:blur(12px);border-block:1px solid #efd9e2}
+.navinner{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;padding:12px 8px}
+nav a{font-size:.72rem;color:#98677d;text-decoration:none;letter-spacing:.04em}nav a:hover{color:#c27e99}
+section{padding:78px 0}
+.section-head{text-align:center;margin-bottom:34px}
+h2{font-size:clamp(2rem,5vw,3.25rem);color:#9d627b;margin:10px 0}
+.section-head p{color:var(--muted);line-height:1.8;max-width:590px;margin:0 auto}
+.letter-shell{max-width:710px;margin:auto;padding:13px;border:1px solid #e9cbd7;border-radius:8px;background:#ffffff75;box-shadow:0 25px 70px #98677d18}
+.letter{background:var(--paper);padding:clamp(25px,6vw,58px);border:1px solid #f1dfe6;position:relative}
+.letter:before{content:"";position:absolute;inset:12px;border:1px solid #f3e5ea;pointer-events:none}
+.letter-content{position:relative;z-index:1}
+.letter-top{display:flex;justify-content:space-between;gap:10px;align-items:center;color:#b18b9a;font-size:.68rem;letter-spacing:.13em;text-transform:uppercase}
+.letter h3{font-style:italic;font-size:2rem;color:#a76b83;margin:35px 0 20px}
+.letter p{font-size:.96rem;line-height:2.05;color:#765d68}
+.signature{font:italic 1.5rem 'Playfair Display',serif;color:#a76b83;margin-top:30px}
+.seal{position:absolute;bottom:-25px;right:25px;width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:#d994ad;color:white;font-size:1.35rem;box-shadow:0 5px 15px #9f647b35}
+.reveal{text-align:center;margin-top:22px}
+.reveal button,.soft-btn{border:1px solid #d9a8ba;color:#9c647b;background:#fff9fb;border-radius:999px;padding:12px 21px;transition:.2s}
+.reveal button:hover,.soft-btn:hover{background:#f7e5ec;transform:translateY(-2px)}
+.hidden{display:none!important}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.tile{min-height:185px;border:1px solid #efd8e1;background:#fff9fbad;padding:24px 18px;text-align:center;border-radius:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 12px 30px #9d6d8010}
+.tile .icon{font-size:1.7rem;margin-bottom:13px}.tile h3{font-size:1.3rem;color:#a16a81;margin:0 0 8px}.tile p{font-size:.84rem;line-height:1.8;color:#927985;margin:0}
+.timeline{max-width:680px;margin:auto;position:relative;padding-left:28px}
+.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:#d9a9bc}
+.event{position:relative;padding:0 0 28px 20px}.event:before{content:"♡";position:absolute;left:-29px;top:-2px;color:#bd8099;background:#f9e8ef;font-size:15px}
+.event h3{font-size:1.3rem;color:#a16a81;margin:0 0 6px}.event p{margin:0;color:#896f7c;line-height:1.8;font-size:.9rem}
+.quote{max-width:680px;margin:auto;text-align:center;padding:42px 25px;border-top:1px solid #e8cbd6;border-bottom:1px solid #e8cbd6}
+.quote p{font:italic 1.55rem/1.65 'Playfair Display',serif;color:#9d627b;margin:0}.quote span{display:block;margin-top:17px;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#b28b9a}
+.songlist{max-width:680px;margin:auto;display:grid;gap:12px}
+.song{display:flex;align-items:center;gap:15px;padding:16px 18px;background:#fff9fbba;border:1px solid #efd8e1}
+.songno{width:37px;height:37px;border-radius:50%;display:grid;place-items:center;background:#f5e1e9;color:#a66d84;flex-shrink:0}
+.song strong{display:block;color:#865b6f;font-size:.9rem}.song small{display:block;color:#a48793;margin-top:4px}
+.song a{margin-left:auto;color:#a66d84;text-decoration:none;font-size:.78rem;white-space:nowrap}
+.song a:hover{text-decoration:underline}
+.encourage{max-width:690px;margin:auto;background:#fff9fbad;border:1px solid #efd8e1;padding:clamp(25px,5vw,45px);text-align:center}
+.encourage p{font:italic 1.45rem/1.7 'Playfair Display',serif;color:#9d627b;margin:0}
+.footer{text-align:center;padding:48px 15px 60px;color:#9b7b88;font-size:.8rem}.footer .heart{font-size:1.6rem;color:#cc8da5;margin-bottom:10px}
+#toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:#fffafc;border:1px solid #efd5df;color:#95647a;padding:12px 18px;border-radius:999px;box-shadow:0 8px 30px #89576c20;transition:.3s;z-index:10;font-size:.85rem;white-space:nowrap}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.petal{position:fixed;top:-20px;pointer-events:none;z-index:5;animation:fall linear forwards;opacity:.7}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.tile{min-height:145px}.corner{font-size:1.5rem}.hero{padding-top:60px}.letter-top{font-size:.57rem}.navinner{gap:13px}nav a{font-size:.66rem}.song{gap:10px}.song a{font-size:.7rem}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+  <span class="corner c1">✿</span><span class="corner c2">♡</span><span class="corner c3">✧</span><span class="corner c4">❀</span>
+  <div class="hero-inner wrap">
+    <span class="eyebrow">a little letter, made with love</span><span class="flower">୨୧</span>
+    <h1>For my dearest<br><em>Anyem.</em></h1>
+    <p class="lead">Ada seseorang yang hadir sejak awal perjalanan kuliah, lalu perlahan menjadi bagian kecil yang berarti dalam cerita. Halaman ini aku buat khusus untuk kamu—dengan banyak rasa terima kasih yang mungkin belum sempat aku ucapkan langsung.</p>
+    <button class="primary" onclick="document.querySelector('#surat').scrollIntoView({behavior:'smooth'})">Buka surat dari Caca ♡</button>
+    <div class="small-note">a little corner of the internet, just for you</div>
+  </div>
+</header>
+<nav><div class="navinner"><a href="#surat">SURAT</a><a href="#alasan">ALASAN</a><a href="#perjalanan">PERJALANAN</a><a href="#playlist">PLAYLIST</a><a href="#harapan">HARAPAN</a></div></nav>
+<main>
+<section id="surat"><div class="wrap">
+  <div class="section-head"><div class="kicker">a letter for you</div><h2>Dear, Anyem ♡</h2><p>Beberapa hal memang lebih mudah disampaikan lewat tulisan.</p></div>
+  <div class="letter-shell"><article class="letter"><div class="letter-content">
+    <div class="letter-top"><span>✧ a note from caca</span><span>with love, always</span></div>
+    <h3>Hai, Anyem...</h3>
+    <p>Aku kadang masih merasa lucu kalau mengingat bahwa kita dipertemukan sejak awal perkuliahan. Dari sekian banyak orang yang bisa saja aku temui, ternyata semesta memperkenalkan aku sama kamu. Dan hari ini, aku cuma ingin menyempatkan diri untuk bilang kalau aku bersyukur banget tentang itu.</p>
+    <p>Ada satu hal dari kamu yang dari awal aku suka: sifat dewasa yang kamu punya. Cara kamu melihat sesuatu, cara kamu bersikap, dan pembawaanmu yang terasa tenang itu selalu punya kesan tersendiri buat aku. Mungkin aku nggak sering bilang, tapi aku benar-benar mengagumi sisi itu dari dirimu.</p>
+    <p>Anyem, makasih ya sudah mau jadi temanku. Makasih sudah hadir dan menjadi salah satu orang yang mewarnai perjalanan kuliahku. Terima kasih karena sudah memberi ruang untuk sebuah pertemanan yang sederhana, tapi berarti buat aku. Aku mungkin belum selalu jadi teman yang sempurna, belum tentu selalu tahu harus berkata apa, tapi aku harap kamu tahu kalau aku tulus menghargai kehadiranmu.</p>
+    <p>Aku nggak tahu nanti perjalanan kita akan membawa kita sejauh apa. Mungkin akan ada kesibukan, perubahan, hari-hari yang melelahkan, atau jalan masing-masing yang harus kita tempuh. Tapi aku berharap, sesibuk apa pun nanti, kita tetap bisa saling menyapa dan mengingat bahwa pernah ada masa ketika kita berbagi cerita di perjalanan awal ini.</p>
+    <p>Semoga kamu selalu punya alasan untuk bahagia, selalu dikelilingi orang-orang yang baik, dan selalu diberi kekuatan untuk melewati apa pun yang sedang kamu usahakan. Jangan terlalu keras sama diri sendiri, ya. Kamu juga pantas mendapat istirahat, dipahami, dan disayangi.</p>
+    <p>Terima kasih sudah menjadi Anyem yang aku kenal. Terima kasih sudah mau jadi temanku. Sesederhana itu, tapi sungguh berarti.</p>
+    <div class="signature">With love, Caca ♡</div>
+  </div><div class="seal">♡</div></article></div>
+  <div class="reveal"><button id="secretBtn" onclick="toggleSecret()">Ada pesan kecil yang kusimpan untukmu ✧</button></div>
+  <div class="letter-shell hidden" id="secret" style="margin-top:22px"><article class="letter"><div class="letter-content">
+    <div class="letter-top"><span>✧ a little secret</span><span>only for anyem</span></div><h3>Satu hal yang perlu kamu tahu...</h3>
+    <p>Kalau suatu hari kamu merasa kurang, merasa tertinggal, atau mulai meragukan dirimu sendiri, tolong ingat bahwa ada banyak hal baik dalam dirimu yang mungkin belum sempat kamu lihat.</p>
+    <p>Aku melihat seseorang yang dewasa, berharga, dan punya caranya sendiri untuk membuat orang di sekitarnya merasa nyaman. Aku harap kamu nggak pernah merasa harus menjadi orang lain supaya layak disukai.</p>
+    <p>Terus jadi Anyem yang aku kenal, ya. Dunia mungkin nggak selalu lembut, tapi semoga kamu nggak kehilangan kelembutan hatimu sendiri.</p>
+    <div class="signature">I'm quietly cheering for you. — Caca</div>
+  </div></article></div>
+</div></section>
+<section id="alasan"><div class="wrap">
+  <div class="section-head"><div class="kicker">little things i appreciate</div><h2>Alasan aku bersyukur punya kamu</h2><p>Mungkin kelihatannya sederhana, tapi hal-hal kecil seperti ini yang membuat kehadiranmu berarti.</p></div>
+  <div class="grid">
+    <div class="tile"><div class="icon">🌷</div><h3>Kedewasaanmu</h3><p>Aku suka caramu bersikap dewasa dan melihat sesuatu dengan tenang. Ada banyak hal yang bisa aku pelajari dari itu.</p></div>
+    <div class="tile"><div class="icon">♡</div><h3>Kehadiranmu</h3><p>Terima kasih sudah membuka ruang untuk berteman denganku. Aku nggak menganggap itu sebagai hal yang biasa.</p></div>
+    <div class="tile"><div class="icon">🕊️</div><h3>Jadi dirimu sendiri</h3><p>Kamu nggak harus melakukan hal besar untuk jadi berarti. Menjadi Anyem saja sudah punya tempat tersendiri dalam ceritaku.</p></div>
+  </div>
+</div></section>
+<section id="perjalanan"><div class="wrap">
+  <div class="section-head"><div class="kicker">our little story</div><h2>Dari awal perkuliahan, hingga hari ini</h2><p>Sebuah perjalanan yang masih terus ditulis. Ini bukan tentang seberapa lama, tapi tentang rasa syukur karena pernah dipertemukan.</p></div>
+  <div class="timeline">
+    <div class="event"><h3>Awal perkuliahan</h3><p>Di antara wajah-wajah baru dan cerita yang belum dimulai, aku bertemu kamu. Sebuah perkenalan sederhana yang ternyata menjadi bagian dari perjalanan ini.</p></div>
+    <div class="event"><h3>Mulai mengenalmu</h3><p>Pelan-pelan aku mengenal sifatmu, termasuk sisi dewasa yang sejak awal membuatku kagum dan nyaman untuk berteman.</p></div>
+    <div class="event"><h3>Hari ini</h3><p>Aku membuat halaman kecil ini sebagai ucapan terima kasih. Mungkin sederhana, tapi aku ingin kamu tahu bahwa pertemanan ini aku hargai.</p></div>
+    <div class="event"><h3>Semoga nanti dan seterusnya</h3><p>Semoga masih ada banyak cerita, kabar baik, tawa, dan kesempatan untuk saling mendukung di perjalanan masing-masing.</p></div>
+  </div>
+</div></section>
+<section id="playlist"><div class="wrap">
+  <div class="section-head"><div class="kicker">songs that feel like friendship</div><h2>A little playlist for you</h2><p>Beberapa lagu yang bisa menemani saat kamu ingin beristirahat sejenak. Klik judul untuk membukanya di Spotify.</p></div>
+  <div class="songlist">
+    <div class="song"><div class="songno">01</div><div><strong>Count on Me</strong><small>Bruno Mars · tentang selalu ada untuk teman</small></div><a href="https://open.spotify.com/search/Count%20on%20Me%20Bruno%20Mars" target="_blank" rel="noopener">Listen ♫ ↗</a></div>
+    <div class="song"><div class="songno">02</div><div><strong>You've Got a Friend</strong><small>Carole King · tentang persahabatan yang menenangkan</small></div><a href="https://open.spotify.com/search/You%27ve%20Got%20a%20Friend%20Carole%20King" target="_blank" rel="noopener">Listen ♫ ↗</a></div>
+    <div class="song"><div class="songno">03</div><div><strong>Long Live</strong><small>Taylor Swift · untuk kenangan yang ingin disimpan</small></div><a href="https://open.spotify.com/search/Long%20Live%20Taylor%20Swift" target="_blank" rel="noopener">Listen ♫ ↗</a></div>
+    <div class="song"><div class="songno">04</div><div><strong>Untuk Perempuan yang Sedang Dalam Pelukan</strong><small>Payung Teduh · untuk jeda yang hangat dan tenang</small></div><a href="https://open.spotify.com/search/Untuk%20Perempuan%20yang%20Sedang%20Dalam%20Pelukan%20Payung%20Teduh" target="_blank" rel="noopener">Listen ♫ ↗</a></div>
+  </div>
+</div></section>
+<section id="harapan"><div class="wrap">
+  <div class="section-head"><div class="kicker">a wish from caca</div><h2>Doa dan harapan untukmu</h2><p>Hal-hal baik yang selalu ingin aku doakan untuk Anyem.</p></div>
+  <div class="encourage"><p>Semoga langkahmu selalu dimudahkan, hatimu dijaga tetap tenang, dan segala hal baik yang sedang kamu perjuangkan perlahan menemukan jalannya. Semoga kamu bertemu banyak alasan untuk tersenyum, diberi kesehatan, dikelilingi orang-orang tulus, dan selalu punya keberanian untuk tumbuh menjadi versi dirimu yang kamu impikan.</p><p style="font: .9rem/1.9 'DM Sans',sans-serif;color:#987b88;margin-top:22px">Kalau hari ini terasa berat, istirahatlah sebentar. Kamu nggak harus menyelesaikan semuanya sekaligus. Satu langkah kecil pun tetap sebuah kemajuan.</p></div>
+</div></section>
+<section><div class="wrap"><div class="quote"><p>“Some people become a lovely part of our story without even realizing how much they mean to us.”</p><span>for anyem, from caca</span></div></div></section>
+</main>
+<footer class="footer"><div class="heart">♡</div><div>Made with love, especially for Anyem.</div><div style="margin-top:8px">Terima kasih sudah menjadi bagian dari cerita Caca. ✧</div></footer>
+<div id="toast">A little reminder: you are appreciated, Anyem ♡</div>
+<script>
+function toggleSecret(){const el=document.getElementById('secret'),btn=document.getElementById('secretBtn');const opening=el.classList.contains('hidden');el.classList.toggle('hidden');btn.textContent=opening?'Tutup pesan rahasia ♡':'Ada pesan kecil yang kusimpan untukmu ✧';if(opening)el.scrollIntoView({behavior:'smooth',block:'center'});}
+function petals(){const symbols=['♡','✿','✧','❀'];const p=document.createElement('span');p.className='petal';p.textContent=symbols[Math.floor(Math.random()*symbols.length)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*13)+'px';p.style.color=['#d99bb2','#c98ba4','#e6b5c7'][Math.floor(Math.random()*3)];const d=7+Math.random()*6;p.style.animationDuration=d+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),d*1000);}
+setInterval(petals,1250);
+</script>
+</body></html>
